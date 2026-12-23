@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 700" width="860" height="700" font-family="Helvetica,Arial,sans-serif" role="img" aria-label="Radar chart of hands-on levels by domain">
+<rect width="860" height="700" rx="14" fill="#ffffff"/>
+<text x="40" y="46" font-size="21" font-weight="600" fill="#1b1b1a">Hands-on-ometer</text>
+<text x="40" y="70" font-size="13.5" fill="#6b6b66">Highest hands-on level reached vs. 2027 target (0-5)</text>
+<rect x="40" y="92" width="22" height="4" rx="2" fill="#4C78DB"/>
+<text x="72" y="99" font-size="13" fill="#1b1b1a">Highest level reached</text>
+<rect x="236" y="92" width="22" height="4" rx="2" fill="#E8833A"/>
+<rect x="243" y="92" width="5" height="4" fill="#ffffff"/>
+<text x="268" y="99" font-size="13" fill="#1b1b1a">2027 target</text>
+<polygon points="430.00,319.00 458.99,331.01 471.00,360.00 458.99,388.99 430.00,401.00 401.01,388.99 389.00,360.00 401.01,331.01" fill="none" stroke="#dcdcd7" stroke-width="1"/>
+<polygon points="430.00,278.00 487.98,302.02 512.00,360.00 487.98,417.98 430.00,442.00 372.02,417.98 348.00,360.00 372.02,302.02" fill="none" stroke="#dcdcd7" stroke-width="1"/>
+<polygon points="430.00,237.00 516.97,273.03 553.00,360.00 516.97,446.97 430.00,483.00 343.03,446.97 307.00,360.00 343.03,273.03" fill="none" stroke="#dcdcd7" stroke-width="1"/>
+<polygon points="430.00,196.00 545.97,244.03 594.00,360.00 545.97,475.97 430.00,524.00 314.03,475.97 266.00,360.00 314.03,244.03" fill="none" stroke="#dcdcd7" stroke-width="1"/>
+<polygon points="430.00,155.00 574.96,215.04 635.00,360.00 574.96,504.96 430.00,565.00 285.04,504.96 225.00,360.00 285.04,215.04" fill="none" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="430.00" y2="155.00" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="574.96" y2="215.04" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="635.00" y2="360.00" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="574.96" y2="504.96" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="430.00" y2="565.00" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="285.04" y2="504.96" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="225.00" y2="360.00" stroke="#dcdcd7" stroke-width="1"/>
+<line x1="430" y1="360" x2="285.04" y2="215.04" stroke="#dcdcd7" stroke-width="1"/>
+<text x="437" y="364.0" font-size="10.5" fill="#6b6b66">0</text>
+<text x="437" y="323.0" font-size="10.5" fill="#6b6b66">1</text>
+<text x="437" y="282.0" font-size="10.5" fill="#6b6b66">2</text>
+<text x="437" y="241.0" font-size="10.5" fill="#6b6b66">3</text>
+<text x="437" y="200.0" font-size="10.5" fill="#6b6b66">4</text>
+<text x="437" y="159.0" font-size="10.5" fill="#6b6b66">5</text>
+<polygon points="430.00,196.00 545.97,244.03 553.00,360.00 574.96,504.96 430.00,524.00 314.03,475.97 348.00,360.00 343.03,273.03" fill="#4C78DB" fill-opacity="0.16" stroke="#4C78DB" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="430.00,196.00 545.97,244.03 553.00,360.00 574.96,504.96 430.00,524.00 285.04,504.96 307.00,360.00 343.03,273.03" fill="none" stroke="#E8833A" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="430.00" cy="196.00" r="4" fill="#4C78DB"/>
+<circle cx="545.97" cy="244.03" r="4" fill="#4C78DB"/>
+<circle cx="553.00" cy="360.00" r="4" fill="#4C78DB"/>
+<circle cx="574.96" cy="504.96" r="4" fill="#4C78DB"/>
+<circle cx="430.00" cy="524.00" r="4" fill="#4C78DB"/>
+<circle cx="314.03" cy="475.97" r="4" fill="#4C78DB"/>
+<circle cx="348.00" cy="360.00" r="4" fill="#4C78DB"/>
+<circle cx="343.03" cy="273.03" r="4" fill="#4C78DB"/>
+<circle cx="430.00" cy="196.00" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<circle cx="545.97" cy="244.03" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<circle cx="553.00" cy="360.00" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<circle cx="574.96" cy="504.96" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<circle cx="430.00" cy="524.00" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<circle cx="285.04" cy="504.96" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<circle cx="307.00" cy="360.00" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<circle cx="343.03" cy="273.03" r="4.2" fill="#ffffff" stroke="#E8833A" stroke-width="2"/>
+<text x="430.0" y="117.0" text-anchor="middle" font-size="12.5" fill="#1b1b1a">Software</text>
+<text x="430.0" y="133.0" text-anchor="middle" font-size="12.5" fill="#1b1b1a">Engineering</text>
+<text x="600.4" y="193.8" text-anchor="start" font-size="12.5" fill="#1b1b1a">Data Engineering</text>
+<text x="671.0" y="360.0" text-anchor="start" font-size="12.5" fill="#1b1b1a">BI &amp; Analytics</text>
+<text x="600.4" y="526.2" text-anchor="start" font-size="12.5" fill="#1b1b1a">AI &amp; Automation</text>
+<text x="430.0" y="587.0" text-anchor="middle" font-size="12.5" fill="#1b1b1a">Infrastructure &amp;</text>
+<text x="430.0" y="603.0" text-anchor="middle" font-size="12.5" fill="#1b1b1a">IT Services</text>
+<text x="259.6" y="526.2" text-anchor="end" font-size="12.5" fill="#1b1b1a">Architecture</text>
+<text x="189.0" y="360.0" text-anchor="end" font-size="12.5" fill="#1b1b1a">Security</text>
+<text x="259.6" y="185.8" text-anchor="end" font-size="12.5" fill="#1b1b1a">Data Governance</text>
+<text x="259.6" y="201.8" text-anchor="end" font-size="12.5" fill="#1b1b1a">&amp; Management</text>
+<text x="40" y="630" font-size="12" fill="#6b6b66">Levels build on each other:  0 Foundational knowledge  &#183;  1 Technical fluency  &#183;  2 Technical ownership</text>
+<text x="40" y="650" font-size="12" fill="#6b6b66">3 Prototyper  &#183;  4 Occasional builder  &#183;  5 Ships regularly</text>
+</svg>
